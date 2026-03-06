@@ -5,7 +5,7 @@ function App(){
     const[text,setText]=useState("Sanjith Hegde");
     const[video,setVideo]=useState([]);
     const getVideo=async()=>{
-        const res=await axios.post("http://localhost:5000/mood",
+        const res=await axios.post(" https://mood-rec-n2t1.onrender.com",
             {text:text});
             setVideo(res.data);
     };
